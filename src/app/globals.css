@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --color-letra: #00d700;
+  --color-fondo: #0b0b0b;
+  --color-fondoclaro: #161616d9;
+  --color-green: #00ff22;
+  --color-amarillo: #ffd700;
+}
+
+:root {
+  background-color: #0b0b0b;
+  color: #ffffff;
+}
+
+h1, h2, h3 {
+  font-family: 'Orbitron';
+}
